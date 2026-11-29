@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <title>JailbreakMe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">JailbreakMe</div>
+            <div class="version">iOS 6 &amp; iOS 7</div>
+        </div>
+
+        <div class="content">
+            <div class="hero">
+                <div class="icon">✳</div>
+                <h1>It's your device.</h1>
+                <p>Freedom starts here.</p>
+            </div>
+
+            <div class="device-panel">
+                <div class="panel-title">DEVICE INFORMATION</div>
+                <div class="device-row">
+                    <span>Device</span>
+                    <strong id="device">Detecting...</strong>
+                </div>
+                <div class="device-row">
+                    <span>iOS Version</span>
+                    <strong id="ios">Detecting...</strong>
+                </div>
+                <div class="device-row">
+                    <span>Browser</span>
+                    <strong id="browser">Detecting...</strong>
+                </div>
+                <div class="device-row">
+                    <span>Compatibility</span>
+                    <strong id="compatibility">Checking...</strong>
+                </div>
+            </div>
+
+            <button id="checkButton" class="check-button">
+                Check Compatibility
+            </button>
+
+            <button id="jailbreakButton" class="jailbreak-button" disabled>
+                Jailbreak
+            </button>
+
+            <div id="message" class="message">
+                Open this page in Safari on a supported device.
+            </div>
+        </div>
+
+        <div class="footer">
+            JailbreakMe Project &bull; Legacy Edition
+            <br>
+            Built for iOS 6 and iOS 7
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

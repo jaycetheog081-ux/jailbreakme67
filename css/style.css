@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #e8edf2;
+    color: #333;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100%;
+    background: #f8f8f8;
+}
+
+.header {
+    height: 55px;
+    padding: 0 16px;
+    background: #252c35;
+    background: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#424b58), to(#202630)
+    );
+    border-bottom: 1px solid #111820;
+    color: white;
+    text-shadow: 0 -1px 1px #111;
+}
+
+.logo {
+    float: left;
+    font-size: 22px;
+    font-weight: 200;
+    line-height: 55px;
+    letter-spacing: -1px;
+}
+
+.version {
+    float: right;
+    font-size: 11px;
+    color: #b8c2ce;
+    line-height: 55px;
+}
+
+.content {
+    padding: 20px 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 25px 0 30px;
+}
+
+.icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 17px;
+    border-radius: 18px;
+    background: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#80c8ed), to(#2875bd)
+    );
+    border: 1px solid #2466a3;
+    color: white;
+    font-size: 52px;
+    line-height: 75px;
+    text-shadow: 0 2px 3px #174b7c;
+    box-shadow: 0 2px 4px rgba(0,0,0,.25);
+}
+
+.hero h1 {
+    font-size: 27px;
+    font-weight: 200;
+    margin: 0 0 7px;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    color: #858585;
+    font-size: 15px;
+    margin: 0;
+    font-weight: 300;
+}
+
+.device-panel {
+    background: white;
+    border: 1px solid #d5d5d5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0,0,0,.08);
+    margin-bottom: 20px;
+}
+
+.panel-title {
+    padding: 10px 12px;
+    background: #ededed;
+    border-bottom: 1px solid #d5d5d5;
+    color: #777;
+    font-size: 10px;
+    font-weight: bold;
+    text-shadow: 0 1px white;
+}
+
+.device-row {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e8e8e8;
+    font-size: 13px;
+}
+
+.device-row:last-child {
+    border-bottom: none;
+}
+
+.device-row span {
+    color: #777;
+}
+
+.device-row strong {
+    float: right;
+    font-weight: 500;
+    color: #333;
+}
+
+.check-button,
+.jailbreak-button {
+    display: block;
+    width: 100%;
+    height: 48px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    border: 1px solid #1d5e99;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    text-shadow: 0 -1px #24527a;
+    background: -webkit-gradient(
+        linear, left top, left bottom,
+        from(#55a9e8), to(#2372b7)
+    );
+    box-shadow: 0 1px 2px rgba(0,0,0,.2);
+}
+
+.jailbreak-button {
+    border-color: #999;
+    background: #aaa;
+    text-shadow: none;
+}
+
+.jailbreak-button:disabled {
+    opacity: .45;
+}
+
+.message {
+    text-align: center;
+    font-size: 12px;
+    line-height: 19px;
+    color: #888;
+    padding: 10px;
+}
+
+.footer {
+    padding: 20px 10px;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    color: #999;
+    font-size: 10px;
+    line-height: 17px;
+}
